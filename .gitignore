@@ -1,0 +1,33 @@
+# Competition data & cached feature parquets (>2 GB)
+data/
+*.parquet
+
+# Saved model predictions & artifacts (>1 GB)
+models/
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.cbm
+
+# Generated submission CSVs
+submissions/
+submission.csv
+submission_*.csv
+
+# Training logs & caches
+catboost_info/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments & OS files
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
